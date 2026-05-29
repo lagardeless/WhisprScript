@@ -1,0 +1,31 @@
+# Local config (use .env.example as template)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+env/
+build/
+dist/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Claude Code workspace
+.claude/
+PROJECT_STATUS.md
+WhisprScript.md
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Whisper model cache (HF caches in user dir by default, but just in case)
+models/
+*.bin
